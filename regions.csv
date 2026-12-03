@@ -38953,4 +38953,4 @@ id,date,region,region_id,cases,deaths,recovered,active,tests,region_to_prefid
 38952,2026-12-03,"Western Greece",GR-G,324286,0,0,0,0,13
 38953,2026-12-03,"Western Macedonia",GR-C,135840,0,0,0,0,14
 38954,2026-12-03,"Without permanent residency in Greece",GR-W,5438,0,0,0,0,15
-38955,2026-12-03,"Under Investigation",GR-U,111680,40294,0,0,0,16
+38955,2026-12-03,"Under Investigation",GR-U,111680,40303,0,0,0,16
