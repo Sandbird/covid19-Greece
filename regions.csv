@@ -39082,3 +39082,19 @@ id,date,region,region_id,cases,deaths,recovered,active,tests,region_to_prefid
 39081,2026-12-11,"Western Macedonia",GR-C,135840,0,0,0,0,14
 39082,2026-12-11,"Without permanent residency in Greece",GR-W,5438,0,0,0,0,15
 39083,2026-12-11,"Under Investigation",GR-U,111680,40313,0,0,0,16
+39084,2026-12-12,Attica,GR-I,2064812,0,0,0,0,1
+39085,2026-12-12,"Central Greece",GR-H,239274,0,0,0,0,2
+39086,2026-12-12,"Central Macedonia",GR-B,984783,0,0,0,0,3
+39087,2026-12-12,Crete,GR-M,372987,0,0,0,0,4
+39088,2026-12-12,"Eastern Macedonia and Thrace",GR-A,268184,0,0,0,0,5
+39089,2026-12-12,Epirus,GR-D,163396,0,0,0,0,6
+39090,2026-12-12,"Ionian Islands",GR-F,111415,0,0,0,0,7
+39091,2026-12-12,"Mount Athos",GR-69,318,0,0,0,0,8
+39092,2026-12-12,"North Aegean",GR-K,97758,0,0,0,0,9
+39093,2026-12-12,Peloponnese,GR-J,276036,0,0,0,0,10
+39094,2026-12-12,"South Aegean",GR-L,179624,0,0,0,0,11
+39095,2026-12-12,Thessaly,GR-E,367522,0,0,0,0,12
+39096,2026-12-12,"Western Greece",GR-G,324286,0,0,0,0,13
+39097,2026-12-12,"Western Macedonia",GR-C,135840,0,0,0,0,14
+39098,2026-12-12,"Without permanent residency in Greece",GR-W,5438,0,0,0,0,15
+39099,2026-12-12,"Under Investigation",GR-U,111680,40313,0,0,0,16
